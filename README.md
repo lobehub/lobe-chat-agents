@@ -52,7 +52,7 @@ You can submit through [**Submit Your Agent**][submit], or use the following ste
 
 ### Step-by-step Instructions
 
-If you wish to add an agent onto the index, make an entry in `agents` directory using `agent-template.json` or `agent-template-full.json`, write a short description and tag it appropriately then open as a pull request ty!
+If you wish to add an agent onto the index, make an entry in src directory using `agent-template.json` or `agent-template-full.json`, write a short description and tag it appropriately then open as a pull request ty!
 
 1. <kbd>Fork</kbd> of this repository.
 2. Make a copy of `agent-template.json` or `agent-template-full.json`
@@ -61,13 +61,13 @@ If you wish to add an agent onto the index, make an entry in `agents` directory 
 5. Submit a pull request and wait for review.
 
 > \[!IMPORTANT]\
-> The `createAt` date will be automatically populated after merge. Please choose the appropriate parameter configuration from `agent-template-full.json` based on your specific needs. This file provides a more comprehensive set of parameters for customization.
+>The createdAt date will be automatically populated after merge. Please choose the appropriate parameter configuration from `agent-template-full.json` based on your specific needs. This file provides a more comprehensive set of parameters for customization.
 
 > \[!NOTE]
 >
 > - Not all agents will be accepted, we will review the agent and make an assessment.
 > - You can submit agents even if you are not the author, but it is preferred that the author do it themselves.
-> - If you wish to have your agent removed, or believes the description does not properly describe your agent, please open the issue or pull request.
+> - If you wish to have your agent removed, or believe the description does not properly describe your agent, please open an issue or pull request.
 
 <div align="right">
 
