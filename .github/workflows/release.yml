@@ -55,7 +55,12 @@ jobs:
           GH_TOKEN: ${{ secrets.GH_TOKEN }}
           github_token: ${{ secrets.GH_TOKEN }}
 
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
       - name: Release
-        run: bun run release
+        run: node node_modules/.bin/semantic-release
         env:
           GITHUB_TOKEN: ${{ secrets.GH_TOKEN }}
